@@ -5,8 +5,8 @@ import yt_dlp
 # Variables
 #
 #########################################################################################
-video_url = "https://www.youtube.com/watch?v=HrgaqGUl8sM&list=RDEMC8fzeVShZE57exsbYjFEsg&index=5"
-video_name = "SodaStereo-CorazonDelator"
+video_url = "https://www.youtube.com/watch?v=vU1qMMvTQ6Q"
+video_name = "Santana-Smooth"
 preferred_quality = 320
 
 #########################################################################################
